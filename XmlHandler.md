@@ -1,4 +1,6 @@
-XmlHandler provides a simple method for read/writing any appropriately annotated Java class. - E.g.
+XmlHandler provides a simple method for reading and writing in XML any appropriately annotated Java class.
+
+Appropriate annotation looks something like this:
 
     import javax.xml.bind.annotation.*;
     @XmlAccessorType(XmlAccessType.FIELD)
@@ -22,11 +24,11 @@ There are 3 methods/tasks:
 
 `handler.writeToXml(barObj, "directory", "Bar_ID");`
 
-Hints:
+Notes:
 
-If the constructor fails, it will log it as Log.type.ERROR; that object will not execute the read/write functions. The constructor will only fail if there is an error in the Xml Annotations of the class that is used in construction.
-
-File outputs go to:  "[Project file]/Generated/[dir String]/[itemId String].xml". (".xml" is always appended)
-File inputs come from: "[Project file]/Files/[dir String]/[filename]" (".xml" is not appended - you must include it).
-
-The directory is optional; if you want to use the root Files/ or Generated/ directories, use an empty string (`""`) as that variable.
+* The constructor can fail. If it does, it will use Log.send(ERROR...)
+* You can check in-program if the xmlHandler is functioning with the `status()` function
+* If the constructor failed, nothing will execute and all returns will be null
+* Ouputs go to "[Project file]/Generated/[directory]/[itemId].xml".
+* Inputs are searched for in "[Project file]/Files/[directory]/[filename]" (Note that ".xml" extension is NOT included in inputs)
+* [directory] variables are optional; to use the root in/out folder, enter `""` for directory.
