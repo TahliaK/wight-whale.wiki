@@ -23,8 +23,10 @@ Below is an annotated example level:
                     <value> 
                         <id>player</id> <!-- Item ID - this should ALWAYS match the key -->
                         <visible>true</visible> <!-- if false, will not render -->
-                        <xPos>125</xPos> <!-- Position on screen x -->
-                        <yPos>50</yPos> <!-- Position on screen y -->
+                        <position>
+                            <x>125</x>
+                            <y>50</y>
+                        </position>
                         <width>10</width> <!-- Sprite width - descriptive, not used to scale -->
                         <height>10</height> <!-- Sprite height - descriptive, not used to scale -->
                         <imgFilename>Files/Images/Skeleton.png</imgFilename> <!-- Image file to load -->
@@ -42,8 +44,10 @@ Below is an annotated example level:
                     <value>
                         <id>light</id> <!-- Should match key -->
                         <visible>true</visible>
-                        <xPos>125</xPos>
-                        <yPos>50</yPos>
+                        <position>
+                            <x>125</x>
+                            <y>50</y>
+                        </position>
                         <width>24</width> <!-- Descriptive, not used to scale -->
                         <height>30</height>
                         <imgFilename>Files/Images/lightA01.png</imgFilename>
@@ -57,8 +61,10 @@ Below is an annotated example level:
                     <value>
                         <id>background</id>
                         <visible>true</visible>
-                        <xPos>0</xPos>
-                        <yPos>0</yPos>
+                        <position>
+                            <x>0</x>
+                            <y>0</y>
+                        </position>
                         <width>500</width> <!-- This IS used to scale the image -->
                         <height>500</height>
                         <imgFilename>Files/Images/background.png</imgFilename>
@@ -77,8 +83,10 @@ Below is an annotated example level:
                     <value>
                         <id>skeleton</id>
                         <visible>true</visible>
-                        <xPos>125</xPos>
-                        <yPos>50</yPos>
+                        <position>
+                            <x>125</x>
+                            <y>50</y>
+                        </position>
                         <width>24</width>
                         <height>30</height>
                         <imgFilename>Files/Images/Skeleton.png</imgFilename>
@@ -93,8 +101,10 @@ Below is an annotated example level:
                     <value>
                         <id>background</id>
                         <visible>true</visible>
-                        <xPos>0</xPos>
-                        <yPos>0</yPos>
+                        <position>
+                            <x>0</x>
+                            <y>0</y>
+                        </position>
                         <width>500</width>
                         <height>500</height>
                         <imgFilename>Files/Images/background2.png</imgFilename>
